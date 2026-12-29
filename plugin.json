@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "s-h-3-step-negotiation",
+  "version": "1.0.0",
+  "description": "S-H 3-Step Negotiation, version 1.0: the complete text of a short method designed to help improve a negotiation, financial or not, packaged as one agent skill. Derived from SHOPLITE 5.0.",
+  "author": {
+    "name": "Graham Harvey",
+    "url": "https://github.com/GrahamAHarvey"
+  },
+  "homepage": "https://github.com/GrahamAHarvey/s-h-3-step-negotiation",
+  "repository": "https://github.com/GrahamAHarvey/s-h-3-step-negotiation",
+  "license": "CC-BY-4.0",
+  "keywords": ["negotiation", "agreements", "collaboration", "decision-making", "agent-to-agent"]
+}
