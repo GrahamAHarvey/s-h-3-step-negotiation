@@ -1,0 +1,38 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Graham Harvey"
+  },
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:github.com:GrahamAHarvey/s-h-3-step-negotiation",
+      "displayName": "S-H 3-Step Negotiation",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/GrahamAHarvey/s-h-3-step-negotiation/main/skills/s-h-3-step-negotiation/SKILL.md",
+      "description": "A short, practical negotiation method for people and AI agents. It helps an actor identify where value could be created or lost, weigh the interests of everyone affected, and declare a frame to harness counterparty strength. Available as a standalone Agent Skill and plain text; no separate agent or hosted execution service is required.",
+      "representativeQueries": [
+        "Help me prepare for a negotiation.",
+        "How can I identify value that both parties could create in a negotiation?",
+        "I need a practical negotiation method for an AI agent negotiating with another agent.",
+        "How can I prepare an opening position for a commercial negotiation?",
+        "How can I take account of everyone affected by a proposed agreement?"
+      ],
+      "capabilities": [
+        "negotiation-preparation",
+        "negotiation-analysis",
+        "value-creation",
+        "multi-party-negotiation"
+      ],
+      "tags": [
+        "negotiation",
+        "negotiation-preparation",
+        "transaction-negotiation",
+        "value-creation",
+        "human-agent-collaboration",
+        "agent-to-agent"
+      ],
+      "version": "1.0"
+    }
+  ]
+}
